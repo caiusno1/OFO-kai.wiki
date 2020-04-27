@@ -1,0 +1,1 @@
+- freetime bar do not spawn on the exact postion
