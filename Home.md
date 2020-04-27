@@ -8,6 +8,7 @@ You may also use vagrant by calling:
 **vagrant up**    
 (You will be prompted for plugins needed for the vagrant template)
 ## Configuration for production
-If you want to use the share functionality from annother device you have to edit the production evironment setting located here:  
+* If you want to use the share functionality from annother device you have to edit the production environment settings located here:  
 {project dir}\OFO-frontend\src\environments\environment.prod.ts  
 You have to change the _**sourceDomain **_attribute to the server ip or domain name
+* For testing purpose on a mobile device we suggest ngrok (https://ngrok.com/). This too can forward the http port to an ngrok address which can be then entered in the production environment settings as described above
