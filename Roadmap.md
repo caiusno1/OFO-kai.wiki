@@ -1,0 +1,1 @@
+On this pages I will name all features that maybe will be implemented in the future
