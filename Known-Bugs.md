@@ -1,1 +1,2 @@
 - freetime bar do not spawn on the exact postion
+- validation don't work propably if you change the day
