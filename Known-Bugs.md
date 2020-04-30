@@ -1,2 +1,3 @@
 - freetime bar do not spawn on the exact postion
 - validation don't work propably if you change the day
+- adding multiple friends (i dont mean via email but via friendlist) at a moment seems to breake event registration. The event is not listed on the friends event list
