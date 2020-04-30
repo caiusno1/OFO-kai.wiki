@@ -24,7 +24,7 @@ You have to change the _sourceDomain_ attribute to the server ip or domain name
 * vagrant (a tool to generate Virtual machines from specification) [I use this because i can't use docker on Windows 10 Home directly]
 * JSON Web Tokens
 (Hope i did not forget something. Otherwise please notify me :))
-## Why i use these technologies
+## Why I use these technologies
 First they are all state of the art technologies in their area :).
 * Angular: A nice framework to modular frontend development. By using TypeScript it is typesafe (at designtime) which helps a lot at development time. Also it implements (and enforces) good practice patterns like: Dependency Injection, Observerpattern via RxJS ... . Also much code can be generated via scaffolding :)
 * express: easy routing framework. Works out of the box and is easy customizable
