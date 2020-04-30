@@ -24,3 +24,14 @@ You have to change the _sourceDomain_ attribute to the server ip or domain name
 * vagrant (a tool to generate Virtual machines from specification) [I use this because i can't use docker on Windows 10 Home directly]
 * JSON Web Tokens
 (Hope i did not forget something. Otherwise please notify me :))
+## Why i use these technologies
+First they are all state of the art technologies in their area :).
+* Angular: A nice framework to modular frontend development. By using TypeScript it is typesafe (at designtime) which helps a lot at development time. Also it implements (and enforces) good pratice pattern like: Dependency Injection, Observerpattern via RxJS ... . Also much code can be generated via scaffolding :)
+* express: easy routing framework. Works out of the box and is easy customizable
+* nodejs: communication to the frontend is easy via json :) & I like nodejs
+* mongodb & monoose: I use json models for my data therefore storing them as mongodb documents feals quite natural. For easier usage I add monoose as an ORM. We are all most familiar working with objects aren't we?
+* passport: a nice middleware enabling multiple authentification strategies. Therefore we can plugin google, facebook ... auth relatively easy :).
+* traefic: I don't want to have trouble with CORS :). So everything works beneath one domain. But to address the separation of concerns principle every (major) module runs in its own docker container
+* docker & docker-compose: I want my (major) modules bundled for easy build and deploy. Docker is the de facto standart for that in practice. docker-compose helps to deploy on click such that i don't have to configure the containers on any start
+* vagrant: Easy way to specify a reproducible development environment that also works on windows 10 Home :). It mainly creates a Virtual box vm with docker and docker-compose support and build and deploy the project there. Additionally it configures the vm to forward local port 80 to vm port 80.
+* JSON Web Token (JWT): An easy way to authentificate api requests. It's easy implementable in passport (server) and Angular (frontend)
